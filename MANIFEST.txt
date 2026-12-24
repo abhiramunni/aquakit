@@ -1,0 +1,27 @@
+AquaKit publish manifest — 26 files
+
+.nojekyll  0 bytes
+404.html  377 bytes
+ACCESSIBILITY.md  421 bytes
+CHANGELOG.md  198 bytes
+CONTRIBUTING.md  234 bytes
+COST.md  223 bytes
+CYCLE.md  264 bytes
+FAQ.md  390 bytes
+GEAR.md  280 bytes
+GUIDES.md  226 bytes
+LICENSE  472 bytes
+PRIVACY.md  234 bytes
+README.md  1815 bytes
+ROADMAP.md  187 bytes
+SPECIES.md  235 bytes
+STOCKING.md  383 bytes
+TROUBLESHOOTING.md  445 bytes
+WATER.md  338 bytes
+aquakit-flatlay.webp  150360 bytes
+aquakit-hero.webp  121794 bytes
+favicon.svg  277 bytes
+index.html  39841 bytes
+qa-test.js  6672 bytes
+robots.txt  82 bytes
+sitemap.xml  169 bytes
